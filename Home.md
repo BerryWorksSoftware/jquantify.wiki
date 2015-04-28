@@ -8,13 +8,10 @@ The two most important subclasses of a common Metric superclass are
 
 An EventCounter object is incremented from anywhere within the program with add(), equivalent to the ++ operator on an int. With no further programmer involvement the following statistics are available at any time from the object:
 
-    total number of times the add() has been called (the current count)
-
-    frequency of counted events over the life of the object
-
-    peak frequency observed, based on discrete time intervals (second, minute, hour, etc.) specified when the counter is constructed
-
-    when the peak frequency occurred
+* total number of times the add() has been called (the current count)
+* frequency of counted events over the life of the object
+* peak frequency observed, based on discrete time intervals (second, minute, hour, etc.) specified when the counter is constructed
+* when the peak frequency occurred
 
 A SessionCounter object counts events marked by start() and stop(). The following statistics are available at any time from the object:
 
