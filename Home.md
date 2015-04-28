@@ -3,7 +3,6 @@ JQuantify is a Java package providing lightweight statistics describing the freq
 The two most important subclasses of a common Metric superclass are
 
 * EventCounter - for application-specific events that occur at arbitrary points in time
-
 * SessionCounter - for application-specific events that have arbitrary start and stop points and therefore duration
 
 An EventCounter object is incremented from anywhere within the program with add(), equivalent to the ++ operator on an int. With no further programmer involvement the following statistics are available at any time from the object:
@@ -15,25 +14,17 @@ An EventCounter object is incremented from anywhere within the program with add(
 
 A SessionCounter object counts events marked by start() and stop(). The following statistics are available at any time from the object:
 
-    all of the EventCounter statistics for session starts (SessionCounter is actually a subclass of EventCounter)
-
-    mean and maximum session duration
-
-    when the maximum session occurred
-
-    duration of a recently completed session
-
-    with regard to the overlapping, or concurrent, sessions for this object
-
-        current number of concurrent sessions
-
-        peak number of concurrent sessions and when that peak occurred
+* all of the EventCounter statistics for session starts (SessionCounter is actually a subclass of EventCounter)
+* mean and maximum session duration
+* when the maximum session occurred
+* duration of a recently completed session
+* current number of concurrent sessions
+* peak number of concurrent sessions and when that peak occurred
 
 In addition to EventCounter and SessionCounter, the primary subclasses of Metric, a VMUsage subclass is also provided such that each call to add() takes another sample of the number of threads and memory utilization. The following statistics are provided:
 
-    current, minimum, maximum, and mean number of threads for the JVM hosting the object
-
-    current, minimum, maximum, and mean bytes of memory used by the JVM (both total and free memory)
+* current, minimum, maximum, and mean number of threads for the JVM hosting the object
+* current, minimum, maximum, and mean bytes of memory used by the JVM (both total and free memory)
 
 
 Where would I use JQuantify ?
