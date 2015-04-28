@@ -27,11 +27,11 @@ In addition to EventCounter and SessionCounter, the primary subclasses of Metric
 * current, minimum, maximum, and mean bytes of memory used by the JVM (both total and free memory)
 
 
-Where would I use JQuantify ?
+**Where would I use JQuantify?**
 
 Use it in your production Java systems in order to increase awareness of the number, frequency, duration, and concurrency of the units of work handled by the system.  Its algorithms are threadsafe and designed to have negligible impact on CPU resources, deferring computation whenever possible from the add(), start(), and stop() methods to the methods that access the statistics. Only a very small fixed amount of memory is required for each counter object.
 
-How is this different from a profiler ?
+**How is this different from a profiler?**
 
 Although JQuantify and profilers such as JProbe and JProfiler provide for quantitative measures of various aspects of running software, they typically are mesauring different things during a different phase of the project and for different purposes.
 
