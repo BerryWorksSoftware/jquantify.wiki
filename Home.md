@@ -2,9 +2,9 @@ JQuantify is a Java package providing lightweight statistics describing the freq
 
 The two most important subclasses of a common Metric superclass are
 
-    EventCounter - for application-specific events that occur at arbitrary points in time
+* EventCounter - for application-specific events that occur at arbitrary points in time
 
-    SessionCounter - for application-specific events that have arbitrary start and stop points and therefore duration
+* SessionCounter - for application-specific events that have arbitrary start and stop points and therefore duration
 
 An EventCounter object is incremented from anywhere within the program with add(), equivalent to the ++ operator on an int. With no further programmer involvement the following statistics are available at any time from the object:
 
